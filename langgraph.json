@@ -1,0 +1,20 @@
+{
+  "dependencies": [
+    ".",
+    "langchain-openai",
+    "langchain-community",
+    "langgraph",
+    "langgraph-checkpoint-sqlite",
+    "tavily-python",
+    "pymysql",
+    "pandas",
+    "numpy",
+    "matplotlib",
+    "seaborn",
+    "requests"
+  ],
+  "graphs": {
+    "agent": "./agent.py:graph"
+  },
+  "env": ".env"
+}
